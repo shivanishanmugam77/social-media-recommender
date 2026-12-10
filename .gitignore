@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+# MovieLens is downloaded automatically by the notebook
+ml-100k/
+ml-100k.zip
